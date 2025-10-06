@@ -20,14 +20,13 @@
         /* ======================================= */
         :root {
             /* Primary Red is replaced with a strong Olive Green */
-            --primary-red: #556B2F; /* Olive Green - Dark and Earthy */
-            --primary-red-light: #2164ffff; /* Honeydew - Very light, almost white for backgrounds/badges */
-            --primary-red-border: #90901bff; /* Olive - for borders on hover */
-            --shadow-light: rgba(85, 107, 47, 0.15); /* Shadow using primary color base */
+            --primary-red: #556B2F; 
+            --primary-red-light: #2164ffff; 
+            --primary-red-border: #90901bff; 
+            --shadow-light: rgba(85, 107, 47, 0.15); 
             --shadow-medium: rgba(85, 107, 47, 0.3);
-            /* Define a new secondary/button color for 'สมัครสมาชิก' */
-            --secondary-button-bg: #8FBC8F; /* Dark Sea Green */
-            --secondary-button-hover: #6B8E23; /* Olive Drab */
+            --secondary-button-bg: #8FBC8F;
+            --secondary-button-hover: #6B8E23;
         }
         
         .topbar-right .btn-secondary {
